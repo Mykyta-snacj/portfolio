@@ -4,7 +4,7 @@ function Header() {
   return (
     <header className={styles.header}>
       <a className={styles.brand} href="#home">
-        YOUR NAME
+        MYKYTA
       </a>
 
       <nav className={styles.navigation} aria-label="Main navigation">
