@@ -1,0 +1,67 @@
+@use "../styles/mixins" as mixins;
+@use "../styles/vars" as vars;
+
+.header {
+  @include mixins.fullsize-grid;
+
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  row-gap: 16px;
+  min-height: 60px;
+  padding: 8px 0 14px;
+  border-bottom: 1px solid vars.$color-header-border;
+
+  @include mixins.for-tablet {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+}
+
+.brand {
+  color: vars.$color-text;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.github {
+  color: vars.$color-text;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 600;
+
+  span {
+    margin-left: 5px;
+    font-size: 15px;
+  }
+}
+
+.navigation {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+
+  a {
+    color: vars.$color-muted;
+    font-size: 13px;
+    text-decoration: none;
+    transition: vars.$transition-color;
+
+    &:hover {
+      color: vars.$color-hover;
+    }
+  }
+
+  @include mixins.for-tablet {
+    grid-column: auto;
+    grid-row: auto;
+    flex: 1;
+    justify-content: center;
+    gap: clamp(16px, 3vw, 32px);
+  }
+}

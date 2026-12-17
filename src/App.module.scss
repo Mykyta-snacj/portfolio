@@ -1,0 +1,58 @@
+@use "./styles/mixins" as mixins;
+@use "./styles/vars" as vars;
+
+.portfolio {
+  @include mixins.page-grid;
+
+  row-gap: 10px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.block {
+  @include mixins.fullsize-grid;
+
+  display: flex;
+  min-height: 84px;
+  align-items: flex-start;
+  padding: 14px;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+
+  h2 {
+    margin: 0;
+    color: vars.$color-subtle;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: lowercase;
+  }
+}
+
+.footer {
+  min-height: 60px;
+}
+
+.intro {
+  min-height: 150px;
+}
+
+.projects {
+  min-height: 180px;
+}
+
+.about,
+.experience,
+.contact {
+  min-height: 112px;
+
+  @include mixins.for-tablet {
+    grid-column: span 4;
+  }
+
+  @include mixins.for-desktop {
+    grid-column: span 8;
+  }
+}
