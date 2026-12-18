@@ -1,5 +1,5 @@
-@use "../styles/mixins" as mixins;
-@use "../styles/vars" as vars;
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
 
 .header {
   @include mixins.fullsize-grid;

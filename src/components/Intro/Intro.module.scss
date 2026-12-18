@@ -1,0 +1,81 @@
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
+
+.intro {
+  @include mixins.fullsize-grid;
+
+  display: grid;
+  gap: 20px;
+  padding: 24px 16px;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+
+  @include mixins.for-tablet {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 32px;
+    padding: 32px;
+  }
+}
+
+.photo {
+  display: block;
+  justify-self: center;
+  width: 140px;
+  height: 140px;
+  border: 2px solid vars.$color-window-frame;
+  border-radius: 50%;
+  object-fit: cover;
+
+  @include mixins.for-tablet {
+    justify-self: end;
+    width: 200px;
+    height: 200px;
+  }
+}
+
+.title {
+  margin: 0 0 12px;
+  color: vars.$color-text;
+  font-size: 28px;
+  line-height: 1.15;
+
+  @include mixins.for-tablet {
+    font-size: 40px;
+  }
+}
+
+.description {
+  max-width: 520px;
+  margin: 0 0 20px;
+  color: vars.$color-muted;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.primaryLink,
+.secondaryLink {
+  padding: 10px 14px;
+  border: 1px solid vars.$color-window-frame;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primaryLink {
+  color: vars.$color-window-title;
+  background: vars.$color-window-bar;
+}
+
+.secondaryLink {
+  color: vars.$color-window-frame;
+  background: vars.$color-surface;
+}
