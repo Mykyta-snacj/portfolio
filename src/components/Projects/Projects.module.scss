@@ -1,0 +1,36 @@
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
+
+.projects {
+  @include mixins.fullsize-grid;
+
+  padding: 16px;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+
+  @include mixins.for-tablet {
+    padding: 24px;
+  }
+}
+
+.title {
+  margin: 0 0 16px;
+  color: vars.$color-text;
+  font-size: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+
+  @include mixins.for-tablet {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  @include mixins.for-desktop {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

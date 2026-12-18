@@ -1,0 +1,47 @@
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
+
+.experience {
+  @include mixins.fullsize-grid;
+
+  padding: 16px;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+
+  @include mixins.for-tablet {
+    grid-column: span 4;
+  }
+
+  @include mixins.for-desktop {
+    grid-column: span 8;
+  }
+}
+
+.title {
+  margin: 0 0 12px;
+  color: vars.$color-text;
+  font-size: 20px;
+}
+
+.list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.item + .item {
+  margin-top: 12px;
+}
+
+.itemTitle {
+  margin: 0 0 4px;
+  color: vars.$color-text;
+  font-size: 15px;
+}
+
+.note {
+  margin: 0;
+  color: vars.$color-muted;
+  font-size: 14px;
+  line-height: 1.5;
+}

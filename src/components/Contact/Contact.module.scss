@@ -1,0 +1,44 @@
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
+
+.contact {
+  @include mixins.fullsize-grid;
+
+  padding: 16px;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+
+  @include mixins.for-tablet {
+    grid-column: span 4;
+  }
+
+  @include mixins.for-desktop {
+    grid-column: span 8;
+  }
+}
+
+.title {
+  margin: 0 0 12px;
+  color: vars.$color-text;
+  font-size: 20px;
+}
+
+.text {
+  margin: 0 0 12px;
+  color: vars.$color-muted;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.link {
+  display: inline-block;
+  padding: 8px 12px;
+  border: 1px solid vars.$color-window-frame;
+  border-radius: 5px;
+  color: vars.$color-window-title;
+  background: vars.$color-window-bar;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}

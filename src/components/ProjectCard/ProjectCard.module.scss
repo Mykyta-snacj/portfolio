@@ -1,0 +1,64 @@
+@use "../../styles/vars" as vars;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid vars.$color-border;
+  border-radius: 8px;
+  background: vars.$color-surface;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid vars.$color-border;
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.title {
+  margin: 0 0 8px;
+  color: vars.$color-text;
+  font-size: 18px;
+}
+
+.description {
+  margin: 0 0 12px;
+  color: vars.$color-muted;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.technology {
+  padding: 4px 8px;
+  border: 1px solid vars.$color-tag-border;
+  border-radius: 4px;
+  color: vars.$color-tag-text;
+  background: vars.$color-tag-surface;
+  font-size: 12px;
+}
+
+.link {
+  margin-top: auto;
+  color: vars.$color-window-frame;
+  font-size: 14px;
+  font-weight: 600;
+}

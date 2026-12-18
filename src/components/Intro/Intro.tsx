@@ -3,13 +3,14 @@ import photo from "./photo-placeholder.svg";
 
 function Intro() {
   return (
-    <section className={styles.intro} aria-labelledby="intro-title">
+    <section className={styles.intro}>
       <div className={styles.content}>
         <h2 id="intro-title" className={styles.title}>
           Hi, I’m a frontend developer.
         </h2>
         <p className={styles.description}>
-          I’m learning frontend development and building web interfaces with React.
+          I’m learning frontend development and building web interfaces with
+          React.
         </p>
         <div className={styles.links}>
           <a className={styles.primaryLink} href="#projects">

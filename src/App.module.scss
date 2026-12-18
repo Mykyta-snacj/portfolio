@@ -4,6 +4,11 @@
 .page {
   min-height: 100vh;
   padding: 16px;
+  background-color: vars.$color-page-background;
+  background-image: url("./assets/background-web.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 .window {
@@ -13,7 +18,7 @@
   overflow: hidden;
   border: 5px solid vars.$color-window-frame;
   border-radius: 6px;
-  background: vars.$color-surface;
+  background: vars.$color-window-surface;
   box-shadow: 7px 7px 0 vars.$color-window-bar-border;
 }
 
@@ -69,42 +74,4 @@
   padding: 16px;
 }
 
-.block {
-  @include mixins.fullsize-grid;
 
-  display: flex;
-  min-height: 84px;
-  padding: 14px;
-  border: 1px solid vars.$color-border;
-  border-radius: 8px;
-  background: vars.$color-surface;
-
-  h2 {
-    margin: 0;
-    color: vars.$color-subtle;
-    font-size: 14px;
-    font-weight: 600;
-  }
-}
-
-.footer {
-  min-height: 60px;
-}
-
-.projects {
-  min-height: 180px;
-}
-
-.about,
-.experience,
-.contact {
-  min-height: 112px;
-
-  @include mixins.for-tablet {
-    grid-column: span 4;
-  }
-
-  @include mixins.for-desktop {
-    grid-column: span 8;
-  }
-}

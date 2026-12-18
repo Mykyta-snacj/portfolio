@@ -7,7 +7,7 @@ function Header() {
         MYKYTA
       </a>
 
-      <nav className={styles.navigation} aria-label="Main navigation">
+      <nav className={styles.navigation}>
         <a href="#home">Home</a>
         <a href="#projects">Projects</a>
         <a href="#about">About</a>

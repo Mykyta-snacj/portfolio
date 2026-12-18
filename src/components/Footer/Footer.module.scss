@@ -1,0 +1,32 @@
+@use "../../styles/mixins" as mixins;
+@use "../../styles/vars" as vars;
+
+.footer {
+  @include mixins.fullsize-grid;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0 4px;
+  border-top: 1px solid vars.$color-header-border;
+}
+
+.copyright {
+  margin: 0;
+  color: vars.$color-muted;
+  font-size: 14px;
+}
+
+.link {
+  color: vars.$color-window-frame;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: vars.$transition-color;
+
+  &:hover {
+    color: vars.$color-hover;
+  }
+}

@@ -4,6 +4,12 @@ import styles from "./App.module.scss";
 //components
 import Header from "./components/Header/Header";
 import Intro from "./components/Intro/Intro";
+import TechStack from "./components/TechStack/TechStack";
+import Projects from "./components/Projects/Projects";
+import About from "./components/About/About";
+import Experience from "./components/Experience/Experience";
+import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -24,32 +30,15 @@ function App() {
 
           <Intro />
 
-          <section className={`${styles.block} ${styles.techStack}`}>
-            <h2>tech stack</h2>
-          </section>
+          <TechStack />
 
-          <section
-            id="projects"
-            className={`${styles.block} ${styles.projects}`}
-          >
-            <h2>projects</h2>
-          </section>
+          <Projects />
 
-          <section id="about" className={`${styles.block} ${styles.about}`}>
-            <h2>about</h2>
-          </section>
+          <About />
+          <Experience />
+          <Contact />
 
-          <section className={`${styles.block} ${styles.experience}`}>
-            <h2>experience</h2>
-          </section>
-
-          <section id="contact" className={`${styles.block} ${styles.contact}`}>
-            <h2>contact</h2>
-          </section>
-
-          <footer className={`${styles.block} ${styles.footer}`}>
-            <h2>footer</h2>
-          </footer>
+          <Footer />
         </div>
       </div>
     </main>
