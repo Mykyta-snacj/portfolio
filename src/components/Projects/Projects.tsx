@@ -1,37 +1,30 @@
+import { Link } from "react-router";
 import ProjectCard from "../ProjectCard/ProjectCard";
+import { projects } from "./projectData";
 import styles from "./Projects.module.scss";
-import portfolioPreview from "./portfolio-preview.svg";
-import tasksPreview from "./tasks-preview.svg";
-import weatherPreview from "./weather-preview.svg";
 
-function Projects() {
+type ProjectsProps = {
+  showAll?: boolean;
+};
+
+function Projects({ showAll = false }: ProjectsProps) {
+  const visibleProjects = showAll ? projects : projects.slice(0, 3);
+
   return (
-    <section id="projects" className={styles.projects} aria-labelledby="projects-title">
-      <h2 id="projects-title" className={styles.title}>
-        Projects
-      </h2>
+    <section id="projects" className={styles.projects}>
+      <h2 className={styles.title}>{showAll ? "All projects" : "Projects"}</h2>
 
       <div className={styles.cards}>
-        <ProjectCard
-          title="Portfolio Website"
-          description="A responsive portfolio built with React."
-          technologies={["React", "TypeScript", "Sass"]}
-          image={portfolioPreview}
-          link="#home"
-        />
-        <ProjectCard
-          title="Task Manager"
-          description="A simple app for organizing daily tasks."
-          technologies={["React", "TypeScript"]}
-          image={tasksPreview}
-        />
-        <ProjectCard
-          title="Weather App"
-          description="A weather interface for checking the forecast."
-          technologies={["JavaScript", "CSS"]}
-          image={weatherPreview}
-        />
+        {visibleProjects.map((project) => (
+          <ProjectCard key={project.title} {...project} />
+        ))}
       </div>
+
+      {!showAll && (
+        <Link className={styles.more} to="/projects">
+          More projects →
+        </Link>
+      )}
     </section>
   );
 }

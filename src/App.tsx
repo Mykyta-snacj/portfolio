@@ -1,17 +1,22 @@
-//styles
+import { useEffect } from "react";
+import { Navigate, Route, Routes, useLocation } from "react-router";
 import styles from "./App.module.scss";
-
-//components
 import Header from "./components/Header/Header";
-import Intro from "./components/Intro/Intro";
-import TechStack from "./components/TechStack/TechStack";
-import Projects from "./components/Projects/Projects";
-import About from "./components/About/About";
-import Experience from "./components/Experience/Experience";
-import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
+import Home from "./pages/Home";
+import ProjectsPage from "./pages/ProjectsPage";
 
 function App() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [location]);
+
   return (
     <main className={styles.page}>
       <div className={styles.window}>
@@ -28,15 +33,11 @@ function App() {
         <div id="home" className={styles.portfolio}>
           <Header />
 
-          <Intro />
-
-          <TechStack />
-
-          <Projects />
-
-          <About />
-          <Experience />
-          <Contact />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
 
           <Footer />
         </div>

@@ -2,8 +2,8 @@ import styles from "./TechStack.module.scss";
 
 function TechStack() {
   return (
-    <section className={styles.techStack} aria-labelledby="tech-stack-title">
-      <h2 id="tech-stack-title" className={styles.title}>
+    <section className={styles.techStack}>
+      <h2 className={styles.title}>
         Tech stack
       </h2>
 

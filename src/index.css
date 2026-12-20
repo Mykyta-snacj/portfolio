@@ -4,11 +4,30 @@
   font-family: "Inter", sans-serif;
 }
 
+a,
+button {
+  cursor: pointer;
+}
+
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
   min-height: 100vh;
   margin: 0;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
 }

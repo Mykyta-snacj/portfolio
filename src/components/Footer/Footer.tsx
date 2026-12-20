@@ -4,9 +4,9 @@ function Footer() {
   return (
     <footer className={styles.footer}>
       <p className={styles.copyright}>© {new Date().getFullYear()} Mykyta</p>
-      <a className={styles.link} href="#home">
+      <button className={styles.link} type="button" onClick={() => window.scrollTo(0, 0)}>
         Back to top ↑
-      </a>
+      </button>
     </footer>
   );
 }

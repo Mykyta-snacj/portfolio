@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import styles from "./Intro.module.scss";
 import photo from "./photo-placeholder.svg";
 
@@ -5,7 +6,7 @@ function Intro() {
   return (
     <section className={styles.intro}>
       <div className={styles.content}>
-        <h2 id="intro-title" className={styles.title}>
+        <h2 className={styles.title}>
           Hi, I’m a frontend developer.
         </h2>
         <p className={styles.description}>
@@ -13,12 +14,12 @@ function Intro() {
           React.
         </p>
         <div className={styles.links}>
-          <a className={styles.primaryLink} href="#projects">
+          <Link className={styles.primaryLink} to="/#projects">
             View projects
-          </a>
-          <a className={styles.secondaryLink} href="#contact">
+          </Link>
+          <Link className={styles.secondaryLink} to="/#contact">
             Get in touch
-          </a>
+          </Link>
         </div>
       </div>
       <img className={styles.photo} src={photo} alt="Portrait" />

@@ -1,25 +1,21 @@
+import { Link } from "react-router";
 import styles from "./Header.module.scss";
 
 function Header() {
   return (
     <header className={styles.header}>
-      <a className={styles.brand} href="#home">
+      <Link className={styles.brand} to="/">
         MYKYTA
-      </a>
+      </Link>
 
       <nav className={styles.navigation}>
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <Link to="/">Home</Link>
+        <Link to="/projects">Projects</Link>
+        <Link to="/#about">About</Link>
+        <Link to="/#contact">Contact</Link>
       </nav>
 
-      <a
-        className={styles.github}
-        href="https://github.com/"
-        target="_blank"
-        rel="noreferrer"
-      >
+      <a className={styles.github} href="https://github.com/" target="_blank">
         GitHub <span aria-hidden="true">↗</span>
       </a>
     </header>

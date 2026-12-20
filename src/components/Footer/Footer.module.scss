@@ -20,7 +20,10 @@
 }
 
 .link {
+  padding: 0;
+  border: 0;
   color: vars.$color-window-frame;
+  background: none;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;

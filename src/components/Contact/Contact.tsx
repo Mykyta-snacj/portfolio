@@ -9,7 +9,6 @@ function Contact() {
         className={styles.link}
         href="https://github.com/Mykyta-snacj"
         target="_blank"
-        rel="noreferrer"
       >
         GitHub ↗
       </a>

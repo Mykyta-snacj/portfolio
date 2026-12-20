@@ -34,3 +34,16 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+.more {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 8px 12px;
+  border: 1px solid vars.$color-window-frame;
+  border-radius: 5px;
+  color: vars.$color-window-title;
+  background: vars.$color-window-bar;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}

@@ -9,6 +9,18 @@
   background: vars.$color-surface;
 }
 
+.cardButton {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+}
+
 .image {
   display: block;
   width: 100%;
@@ -61,4 +73,66 @@
   color: vars.$color-window-frame;
   font-size: 14px;
   font-weight: 600;
+}
+
+.modal {
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  border: 4px solid vars.$color-window-frame;
+  border-radius: 6px;
+  background: vars.$color-surface;
+  box-shadow: 6px 6px 0 vars.$color-window-bar-border;
+
+  &::backdrop {
+    background: rgba(25, 43, 54, 0.45);
+    backdrop-filter: blur(6px);
+  }
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-bottom: 3px solid vars.$color-window-bar-border;
+  background: vars.$color-window-bar;
+
+  h2 {
+    margin: 0;
+    color: vars.$color-window-title;
+    font-size: 20px;
+  }
+
+  button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid vars.$color-window-bar-border;
+    border-radius: 4px;
+    color: vars.$color-window-title;
+    background: vars.$color-window-frame;
+    font-size: 24px;
+  }
+}
+
+.modalBody {
+  padding: 18px;
+}
+
+.modalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  a {
+    padding: 8px 12px;
+    border: 1px solid vars.$color-window-frame;
+    border-radius: 5px;
+    color: vars.$color-window-title;
+    background: vars.$color-window-bar;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
 }
